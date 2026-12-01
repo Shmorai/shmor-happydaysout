@@ -1,0 +1,105 @@
+{
+  "eyebrow": "New Year · Free days out",
+  "title": "First Day Hikes: A Family New Year's Day Walk",
+  "description": "First Day Hikes on 1 January: how America's State Parks guided walks work, how to find one near you, and a simple plan for a family New Year's Day walk.",
+  "h1": "First Day Hikes: how to start the new year with a family walk",
+  "intro": "Every 1 January, state parks across the United States host guided First Day Hikes, an easy, low-cost way to get the children outside after the festive rush. The details change from park to park, so here is how the programme works, how to find a hike for 1 January 2027, and a plan that works even if you are in the UK and just fancy a New Year's Day walk.",
+  "keywords": [
+    "first day hikes",
+    "first day hikes 2027",
+    "new year's day hike",
+    "new year's day walk with kids",
+    "state park first day hike",
+    "1 january family walk",
+    "free new year activities",
+    "new year's day days out",
+    "first day hike near me",
+    "new year family hike uk"
+  ],
+  "cardText": "How First Day Hikes work, how to find one and how to plan a family walk on 1 January.",
+  "blocks": [
+    {
+      "type": "scout",
+      "mood": "tip",
+      "title": "Scout's New Year tip",
+      "text": "<p>Pick the shortest, easiest hike on offer and be ready to turn back early. A happy 30-minute walk beats a long one that ends in tears, and the start of the year is a good time to build the habit.</p>",
+      "points": [
+        "Check each park's page: many hikes need booking",
+        "Dress in layers and bring a flask and snacks",
+        "Keep a plan B for bad weather"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h2": "What are First Day Hikes?",
+      "html": "<p>First Day Hikes are guided or self-guided walks held in state parks on New Year's Day. America's State Parks, the national association of state park agencies, describes them as a signature programme that lets people across the United States and Canada start the year outdoors. For the 1 January 2026 event it reported that more than 73,000 people hiked about 150,000 miles. Each state runs its own hikes, so there is no single timetable.</p><p>For 2027, Colorado Parks and Wildlife lists its First Day Hikes for Friday 1 January 2027. Other states were still publishing their lists in late 2026 (Wyoming, for example, said its 2027 details would appear in December), so keep checking.</p>"
+    },
+    {
+      "h2": "How to find a First Day Hike near you",
+      "html": "<p>Start with the official hub at America's State Parks, which links to each state's listings, then open your own state park website for the exact time, meeting point, length and difficulty. Look for hikes marked suitable for children or pushchairs. Some states say all day-use fees are waived on 1 January; others may charge as normal, so read the listing rather than assuming.</p><p>Washington State Parks has noted that most of its First Day Hikes need advance registration and that group sizes can be limited. Colorado likewise says some hikes require registration and some do not. Book early if you want a guided hike with a small group.</p>"
+    },
+    {
+      "h2": "What to bring with children",
+      "html": "<ul><li><strong>Layers</strong>: a base layer, a warm middle layer and a waterproof outer, plus hats and gloves.</li><li><strong>Sturdy shoes</strong> with grip: trails can be muddy or icy in January.</li><li><strong>Water, a hot drink and snacks</strong>: little legs run out of energy quickly.</li><li><strong>A small first-aid kit, a charged phone and a torch</strong>: daylight is short in winter.</li><li><strong>Spare socks and mittens</strong> for the car.</li></ul><p>Follow the park's own rules on dogs, trail closures and staying on marked paths.</p>"
+    },
+    {
+      "h2": "A simple plan for the day",
+      "html": "<p>Choose a trail of two miles or less for under-fives and under-elevens, and agree a turn-around time before you set off. Make it a game: a nature scavenger hunt or a photo challenge keeps younger children moving, and teens often like being asked to lead the navigation. Finish with a warm drink or a picnic in the car, then go home early. If you want ideas for longer outings later in the year, see our guide to <a href=\"/blog/us-national-parks-with-kids/\">US national parks with kids</a> and the <a href=\"/blog/every-kid-outdoors-pass/\">Every Kid Outdoors pass</a>.</p>"
+    },
+    {
+      "h2": "In the UK? Plan your own New Year's Day walk",
+      "html": "<p>First Day Hikes are a US programme, but the idea travels well. Pick a local country park, forest or coastal path, check the opening times and car park rules for 1 January (many sites have reduced hours over the holidays), and keep to a short route. Our <a href=\"/blog/boxing-day-forest-walks-with-kids/\">Boxing Day forest walks</a> ideas work just as well for New Year's Day, and our <a href=\"/free-days-out/\">free days out</a> page has more low-cost ideas.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Are First Day Hikes free?",
+      "a": "It depends on the state. Some state park agencies say day-use fees are waived on 1 January, but others may not, so check your state's First Day Hikes page before you go."
+    },
+    {
+      "q": "Do I need to book a First Day Hike?",
+      "a": "Often yes. Washington State Parks says most of its hikes require advance registration, and Colorado says some do. Check the listing for the hike you want."
+    },
+    {
+      "q": "Are First Day Hikes suitable for young children?",
+      "a": "Many are. Look for hikes marked family-friendly, short or pushchair-friendly in each park's listing, and choose the easiest option if you are unsure."
+    },
+    {
+      "q": "What if I live outside the US?",
+      "a": "Create your own version: choose a short local walk, check opening times for 1 January and dress for the weather."
+    }
+  ],
+  "sources": [
+    {
+      "title": "America's State Parks: First Day Hikes",
+      "url": "https://www.stateparks.org/special-programs/first-day-hikes/"
+    },
+    {
+      "title": "Colorado Parks and Wildlife: First Day Hikes, 1 January 2027",
+      "url": "https://cpw.state.co.us/event/events-and-festivals/2027/01/first-day-hikes"
+    },
+    {
+      "title": "Washington State Parks: First Day Hikes press release",
+      "url": "https://parks.wa.gov/node/3197"
+    },
+    {
+      "title": "Wyoming State Parks: First Day Hikes",
+      "url": "https://wyooutdoorrecreation.wyo.gov/index.php/annual-events/first-day-hikes"
+    }
+  ],
+  "related": [
+    "blog/boxing-day-forest-walks-with-kids",
+    "free-days-out"
+  ],
+  "type": "post",
+  "date": "2026-12-01",
+  "updated": "2026-12-01",
+  "slug": "blog/first-day-hikes-new-year-family-walk",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1756982477676-420df08af67c",
+    "alt": "A family walking together on a grassy hill",
+    "credit": "Seljan Salim",
+    "creditUrl": "https://unsplash.com/@seljansalim"
+  }
+}
